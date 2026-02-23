@@ -60,7 +60,7 @@
 		"bignum": "git+https://git@github.com/hotam-singh/bignum.git",
 		"phaeton-cryptography": "git+https://git@github.com/hotam-singh/phaeton-cryptography.git",
 		"@types/node": "10.12.21",
-		"ajv": "6.8.1",
+		"ajv": "6.14.0",
 		"ajv-merge-patch": "4.1.0"
 	},
 	"devDependencies": {
